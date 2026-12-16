@@ -100,7 +100,6 @@
 
 
 
-
 # VLC.JS
 
 VLC media player ported to WebAssembly, running directly in the browser. This project aims to provide a functional web-based UI for VLC, powered by an Emscripten-compiled WASM build.
