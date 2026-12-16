@@ -45,5 +45,4 @@ npm run build
 
 This project builds upon the pioneering work of others in porting VLC to the web:
 
-- **VideoLabs**: For the original VLC.js demo and WebAssembly porting efforts. [View Demo](https://videolabs.io/communication/vlcjs-demo/vlc.html)
 - **Krowemoh**: For the `vlc.js` repository which served as a foundation for the WASM integration. [GitHub Repo](https://github.com/Krowemoh/vlc.js.git)
